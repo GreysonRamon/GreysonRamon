@@ -28,6 +28,7 @@ HTML, CSS e JavaScript · PHP e MySQL · Redes e Hardware · Suporte de TI · He
 - [SoBellas Personalizados](https://github.com/GreysonRamon/sobellas-personalizados) — loja de personalizados para festas com pedido por WhatsApp (PHP/MySQL)
 - [Site do restaurante CW Bistrô](https://github.com/GreysonRamon/site-de-restaurante) — site de restaurante, comida saudável (HTML/CSS/JavaScript)
 - [Jogo da Velha](https://github.com/GreysonRamon/jogo-da-velha) — jogo da velha contra o computador (HTML/CSS/JavaScript)
+- [Catálogo de Defeitos e Correções](https://github.com/GreysonRamon/catalogo-web) — catálogo web de defeitos e correções para PCs, notebooks, redes e periféricos (PHP/MySQL)
 
 ## 📫 Contato
 
